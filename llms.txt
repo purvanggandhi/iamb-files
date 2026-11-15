@@ -1,0 +1,28 @@
+# iamb.club
+
+> It's About Money Bro. Education for Indian stock market certification exams (NISM) and practical market skills, taught through short lessons called braindrops, by Purvang Gandhi.
+
+## About
+- [Home](https://www.iamb.club/): overview of the courses, blog and store
+- [About us](https://www.iamb.club/aboutus): who built iamb.club
+- [Contact us](https://www.iamb.club/contactus): how to reach iamb.club
+
+## Courses
+- [Course store](https://www.iamb.club/s/store): full course catalog, NISM exam prep and Market Mastery levels
+- [NISM courses guide](https://www.iamb.club/s/pages/nism-courses): which NISM certification to pick
+- [Financial Literacy](https://www.iamb.club/courses/Financial-Literacy-6af81534f9c857d18eedcca2): free introduction course
+- [Memberships](https://www.iamb.club/memberships): subscription plans for full course access
+
+## Blog
+- [Blog](https://www.iamb.club/blog): articles on markets, exams and money skills
+
+## Resources
+- [Books on Amazon](https://www.amazon.in/dp/B0GZCHBRC1): Purvang Gandhi's books
+- [Careers guide](https://www.iamb.club/s/pages/careers-guide): career paths in the stock market
+- [Calculators](https://www.iamb.club/s/pages/calculators): free financial calculators
+- [Sitemap](https://www.iamb.club/sitemap.xml): full list of pages
+
+## Ecosystem
+- [MTS Institute](https://www.mts.institute/): mechanical trading systems mentorship programme
+- [Origio Research](https://www.origioresearch.com/): research frameworks and consultancy
+- [The Regime Report](https://theregimereport.substack.com/): market research newsletter

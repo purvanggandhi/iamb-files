@@ -2,12 +2,16 @@
 <!-- iamb.club sitemap, master copy in repo purvanggandhi/iamb-files, also uploaded to Graphy. Add one url block per new course or post. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Main pages -->
-  <url><loc>https://www.iamb.club/</loc></url>
+  <url><loc>https://www.iamb.club/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://www.iamb.club/s/store</loc></url>
   <url><loc>https://www.iamb.club/memberships</loc></url>
   <url><loc>https://www.iamb.club/blog</loc></url>
   <url><loc>https://www.iamb.club/aboutus</loc></url>
   <url><loc>https://www.iamb.club/contactus</loc></url>
+  <url><loc>https://www.iamb.club/s/pages/nism-courses</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/pages/careers-guide</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/pages/calculators</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.iamb.club/s/pages/books</loc><lastmod>2026-11-01</lastmod></url>
   <!-- Courses -->
   <url><loc>https://www.iamb.club/courses/NISM-Series-XV--Research-Analyst-Certification-Examination-Preparation-Course-6ab688dfa1e8f042095f59f3</loc></url>
   <url><loc>https://www.iamb.club/courses/NISM-Series-X-A-Investment-Adviser-Level-1-Certification-Examination-6abe4f5938b8a2c685c3e7d5</loc></url>
@@ -22,6 +26,9 @@
   <url><loc>https://www.iamb.club/courses/Market-Mastery-Program-Level-1-6ac70b9f5aab3a39ce95e4a2</loc></url>
   <url><loc>https://www.iamb.club/courses/Market-Mastery-Program-Level-2-6ac70e31e42934af3f332e93</loc></url>
   <url><loc>https://www.iamb.club/courses/Market-Mastery-Program-Level-3-6ac70efbb33bc7d0cfa80f60</loc></url>
+  <url><loc>https://www.iamb.club/courses/NISM--THE-INVESTOR-AWARENESS-6adc4de704168cf351df1b17</loc></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-V-B-Mutual-Fund-Foundation-Certification-Examination-6adc6a36177f94a4923f67d4</loc></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-XII-Securities-Markets-Foundation-Certification-Examination-6adcafa15ce5160229d4de39</loc></url>
   <!-- Blog posts -->
   <url><loc>https://www.iamb.club/blog/could-the-tax-on-your-stock-profits-go-away</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://www.iamb.club/blog/why-were-markets-up-today</loc><lastmod>2026-10-13</lastmod></url>
@@ -49,4 +56,36 @@
   <url><loc>https://www.iamb.club/blog/why-that-0-emi-offer-is-never-actually-free</loc></url>
   <url><loc>https://www.iamb.club/blog/what-even-is-an-sip-and-why-won-t-your-friends-stop-talking-about-it</loc></url>
   <url><loc>https://www.iamb.club/blog/financial-literacy-money-basics-for-gen-z</loc><lastmod>2026-09-16</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-I-Currency-Derivatives-Certification-Examination-6ae5b6fae62bf96d6eb2f1a8</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-IV-Interest-Rate-Derivatives-Certification-Examination-6ae61d4dc15b1a955d382c81</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-VIII-Equity-Derivatives-Certification-Examination-6ae5c90af4fccd03bbd915ac</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-XVI-Commodity-Derivatives-Certification-Examination-6ae60d5d5b9f190874c459a5</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/nism-series-v-a-mutual-fund-distributors-certification-examination-6ae6407c6af54050f978fe67</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-V-D-Mutual-Fund--Specialized-Investment-Fund-Distributors-Certification-Examination-6ae6b4586af54050f979320b</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Derivatives</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Mutual%20fund%20distribution</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/Financial-Literacy-6af81534f9c857d18eedcca2</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM--XIX-ECategory-III-AIF-Managers-Exam-Preparatory-course-6aca5bbdb84340859f2174d9</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-II-A-Registrars-and-Transfer-Agents-RTA-Certification-Course-6af3c1097828ded29dd9ed6e</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-II-B-Registrars-to-an-Issue-and-Share-Transfer-Agents-Mutual-Fund-Certification-Examination-6af7e399c56b93ac1fd71237</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-VI-Depository-Operations-Certification-Examination-6af8050e9371cbbbe3d5a73a</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-VII-Securities-Operations-and-Risk-Management-Certification-Examination-6af8096f0ecfcd592c7f4949</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-III-A-Securities-Intermediaries-Compliance-Non-Fund-Certification-Examination-6af817fd281c99dced4c4755</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-III-C-Securities-Intermediaries-Compliance-Fund-Certification-Examination-6af822cc0cde7181aab3c10d</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-XXIV-AML-and-CFT-Provisions-in-Securities-Markets-Certification-Examination-6af81204783b7aefbd6b7b70</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-IX-Merchant-Banking-Certification-Examination-6af82ab1eda4e410ac15142f</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-Series-XXIII-Social-Impact-Assessors-Certification-Examination-6af82ed7281c99dced4c5aa2</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-IFSCA-01-Certification-Course-on-AML-and-Counter-Terrorist-Financing-in-the-IFSC-6af8340369c97e00f998116d</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-IFSCA-02A-Certification-Course-on-Cyber-Security-and-Cyber-Resilience-in-the-GIFT-IFSC-Basic-6af839ccd6a93838f64e6709</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/courses/NISM-IFSCA-Certification-Course-on-Cyber-Security-and-Cyber-Resilience-in-the-GIFT-IFSC-Advanced-6af83f84eda4e410ac15229b</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Operations</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Compliance</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Investment%20banking</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Social</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/IFSCA</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Investor%20awareness</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Foundation</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Advisory%20and%20research</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Alternative%20Investment%20Funds%20AIF</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.iamb.club/s/store/courses/Portfolio%20Management%20Services%20PMS</loc><lastmod>2026-11-14</lastmod></url>
 </urlset>
